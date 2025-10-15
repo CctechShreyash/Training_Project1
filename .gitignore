@@ -1,0 +1,95 @@
+# === OS-specific ===
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Compiler-generated ===
+*.o
+*.obj
+*.lo
+*.slo
+*.dep
+*.d
+
+# === Build Directories ===
+/build/
+/cmake-build-*/
+
+# === Binaries and Executables ===
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# === CMake ===
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+install_manifest.txt
+
+# === Visual Studio ===
+*.vcxproj*
+*.sln
+*.vcproj*
+*.ncb
+*.suo
+*.pdb
+*.idb
+*.ipch
+*.aps
+*.opensdf
+*.sdf
+*.cache
+*.tlog
+*.log
+*.vscode
+
+# === CLion / JetBrains IDEs ===
+.idea/
+*.iml
+
+# === Qt Creator ===
+*.pro.user
+*.qbs.user
+*.pro.user.*
+*.qbs.user.*
+*.autosave
+
+# === Code::Blocks ===
+*.layout
+*.depend
+*.layout.save
+
+# === Eclipse ===
+.project
+.cproject
+.settings/
+
+# === Others ===
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# === Unit test outputs ===
+test-results/
+*.gcno
+*.gcda
+*.gcov
+
+# === Conan / vcpkg / Dependencies ===
+.conan/
+conan.lock
+vcpkg_installed/
+vcpkg/buildtrees/
+vcpkg/packages/
